@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valorant Analytics</title>
+  <link rel="stylesheet" href="static/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-diamond">◆</span> VALORANT ANALYTICS
+    </div>
+    <nav>
+      <button class="nav-btn active" data-view="players">Players</button>
+      <button class="nav-btn" data-view="matches">Matches</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="status-bar">
+      API status: <span id="api-status" class="badge">checking…</span>
+    </section>
+
+    <!-- Players View -->
+    <section id="view-players" class="view active">
+      <h2>Player Roster</h2>
+      <table id="players-table">
+        <thead>
+          <tr><th>#</th><th>Username</th><th>Team</th><th>Role</th></tr>
+        </thead>
+        <tbody id="players-body">
+          <tr><td colspan="4" class="loading">Loading…</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Matches View -->
+    <section id="view-matches" class="view">
+      <h2>Recent Matches</h2>
+      <table id="matches-table">
+        <thead>
+          <tr><th>#</th><th>Map</th><th>Team A</th><th>Score</th><th>Team B</th><th>Date</th></tr>
+        </thead>
+        <tbody id="matches-body">
+          <tr><td colspan="6" class="loading">Loading…</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="static/js/app.js"></script>
+</body>
+</html>
